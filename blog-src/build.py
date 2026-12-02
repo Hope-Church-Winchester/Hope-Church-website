@@ -73,7 +73,7 @@ def page(head, nav, footer, assets, *, title, description, canonical, image, bod
     seo = f"""<title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 {assets}
-<link rel="stylesheet" href="blog/blog.css?v=2">
+<link rel="stylesheet" href="blog/blog.css?v=3">
 <!-- SEO -->
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="theme-color" content="#0D1B3E">
@@ -207,7 +207,10 @@ def build_index(posts, chrome):
     for key, c in CATEGORIES.items():
         if any(p["category"] == key for p in posts):
             chips.append(f'<button type="button" class="bl-chip" data-filter="{key}" aria-pressed="false">{c["label"]}</button>')
+    hero = "assets/blog/hero"
     body = f"""<section class="bl-hero" data-hero>
+  <div class="bl-hero-bg" data-hero-bg="" style="background-image: url('{hero}.jpg'); background-image: image-set(url('{hero}.webp') type('image/webp'), url('{hero}.jpg') type('image/jpeg'));"></div>
+  <div class="bl-hero-shade" aria-hidden="true"></div>
   <div class="bl-wrap">
     <div class="bl-kicker">Stories from Hope</div>
     <h1 class="bl-h1">Hope in<br><span>action.</span></h1>

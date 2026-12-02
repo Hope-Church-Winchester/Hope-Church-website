@@ -7,11 +7,23 @@
 .bl-narrow { max-width: 860px; }
 
 /* ---------- hero (blog home) ---------- */
+/* Header photo, treated like the other pages' heroes: navy shade from the
+   left (behind the words) and from the bottom; site.js adds the parallax. */
 .bl-hero {
-  position: relative; background: rgb(8, 15, 30);
-  background-image: radial-gradient(120% 90% at 85% 0%, rgba(63, 92, 170, 0.45), transparent 60%);
-  padding: 170px 40px 84px;
+  position: relative; overflow: hidden; background: rgb(8, 15, 30);
+  min-height: 72vh; display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 170px 40px 8vh;
 }
+.bl-hero-bg {
+  position: absolute; inset: -8% 0; background-size: cover; background-position: center 40%;
+  will-change: transform;
+}
+.bl-hero-shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(to right, rgba(8, 15, 30, 0.92), rgba(8, 15, 30, 0.55) 55%, rgba(8, 15, 30, 0.3)),
+              linear-gradient(to top, rgba(8, 15, 30, 0.85), transparent 50%);
+}
+.bl-hero .bl-wrap { position: relative; width: 100%; }
 .bl-kicker {
   font-family: Inter; font-size: 15px; font-weight: 600; letter-spacing: 0.2em;
   text-transform: uppercase; color: rgb(163, 192, 232); margin-bottom: 22px;
@@ -162,7 +174,8 @@
   .bl-card-featured .bl-card-media { min-height: 0; aspect-ratio: 16 / 10; flex: none; padding: 14px 14px 0; }
 }
 @media (max-width: 700px) {
-  .bl-hero { padding: 120px 20px 56px; }
+  .bl-hero { padding: 120px 20px 56px; min-height: 0; }
+  .bl-hero-bg { background-position: 14% 30%; }
   .bl-lede { font-size: 19px; }
   .bl-section, .bl-more { padding-left: 16px; padding-right: 16px; }
   .bl-grid { grid-template-columns: 1fr; gap: 18px; }
