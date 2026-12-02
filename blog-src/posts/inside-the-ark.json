@@ -6,7 +6,12 @@
   "author": "Nick Woodford",
   "category": "city",
   "excerpt": "The Ark fills our building with 140 toddlers, carers and coffee every Monday. Helen Kittow on Winchester's friendliest play space, and how to join in.",
-  "cover": null,
+  "cover": {
+    "src": "assets/blog/inside-the-ark/cover",
+    "w": 1464,
+    "h": 724,
+    "alt": "Toddlers playing with toy diggers at The Ark"
+  },
   "body": [
     {
       "type": "html",
@@ -17,16 +22,41 @@
       "html": "<h3>A soft place to land</h3><p>Caring for small children can be surprisingly lonely.</p><p>\"We regularly welcome first-time visitors who may be new to the area, or new parents, or isolated in other ways,\" Jeremy says. \"At The Ark, we can help people make connections and friendships.\"</p><p>Some arrive knowing nobody in the city. Some arrive on four hours' sleep. Either way, there's a chair, a hot drink, and a team who are genuinely pleased you came.</p><p>\"As we've built relationships with our visitors, we've seen people really open up about their challenges. We've been able to encourage them, share our own stories and pray with them.\"</p><p>One of the team came as a visitor first: <em>\"The Ark was such a sanctuary to escape to with small children on a Monday morning. My children could relax into the space, and I could actually talk to another adult.\"</em></p><h3>The people behind the ARK</h3><p>None of this happens by itself. A dedicated team of volunteers build the whole thing every Monday morning, then pack it away again afterwards.</p><p><em>\"It is the highlight of my week to serve on The Ark team. I put everything into a Monday morning, but I get so much more back.\"</em></p><p><em>\"I love serving here because, having little ones myself, I know what a blessing stay-and-play groups are for keeping you sane.\"</em></p><p><em>\"I love getting to speak to so many people about God, and finding creative ways to share that.\"</em></p><p>Before the doors open, the team gather for ten minutes. A short reflection, then prayer for the morning ahead and for each other. It's brief, and it's the bit several of them name as their favourite part of the week.</p>"
     },
     {
+      "type": "img",
+      "src": "assets/blog/inside-the-ark/01",
+      "w": 730,
+      "h": 410,
+      "alt": "A toddler doing a wooden vehicle puzzle at The Ark",
+      "caption": ""
+    },
+    {
       "type": "html",
       "html": "<h3>Where faith fits in</h3><p>Faith turns up in the ordinary parts of the morning: in the songs at singing time, in the stories, in the conversations over coffee, and in the offer of prayer for anyone who'd like it.</p><p>\"We've had many opportunities to pray for people over the years, and we've seen God answer in ways we didn't expect,\" Helen says. \"We see Monday mornings as a chance to sow seeds.\"</p><p>At the end of each year, every child moving on to school is given a Bible to take with them.</p><p>Nobody is going to corner you by the coffee hatch. Plenty of families come for the play and the company alone, and that's genuinely fine.</p>"
+    },
+    {
+      "type": "img",
+      "src": "assets/blog/inside-the-ark/02",
+      "w": 730,
+      "h": 410,
+      "alt": "A child doing a craft activity at The Ark",
+      "caption": ""
     },
     {
       "type": "html",
       "html": "<h3>The moments that stay with you</h3><p>Ask the team for a favourite memory and the answers come quickly.</p><p>The mum of triplet babies who finally had somewhere safe, fun and manageable to spend a Monday. The children from families with no church background who started requesting the Christian songs at singing time. The little boy who turned up with a broken arm and asked if someone would pray for it.</p><p>And the friendships that outlast the toddler years entirely. Team members bump into Ark families in town, at the school gate, in the holidays, long after the buggies have been retired.</p><p>\"It's shown me that it doesn't matter how different your experience of family life is,\" one volunteer says. \"We can all find something in common, whether that's on a parenting level or just a human one.\"</p>"
     },
     {
+      "type": "img",
+      "src": "assets/blog/inside-the-ark/03",
+      "w": 730,
+      "h": 410,
+      "alt": "Children playing with toy animals on a red tablecloth at The Ark",
+      "caption": ""
+    },
+    {
       "type": "html",
       "html": "<h3>Come and join us</h3><p>If you've got a pre-schooler and a free Monday morning, you'd be very welcome. You don't need to book, and you don't need to know anyone. Turn up in whatever state you managed to leave the house in. So did everyone else.</p><p><strong>The Ark runs every Monday during term time at Hope Church. Entry is £1 per family. For all ages from birth to school. Just turn up, or email </strong><a href=\"mailto:office@hopewinchester.org?\"><strong>office@hopewinchester.org</strong></a><strong> if you'd like to know more first.</strong></p>"
     }
-  ]
+  ],
+  "photo_consent": "Photos of children used with parental consent (forms held) and Safeguarding sign-off, confirmed December 2026."
 }
