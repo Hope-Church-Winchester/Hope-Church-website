@@ -47,11 +47,15 @@
   color: inherit; box-shadow: 0 8px 26px -18px rgba(13, 27, 62, 0.35);
 }
 .bl-card:hover { color: inherit; }
-.bl-card-media { aspect-ratio: 16 / 10; overflow: hidden; background: rgb(13, 27, 62); }
+/* Photos sit inset in the card with a narrow white frame and rounded corners,
+   plus one gentle, shared colour balance, so covers feel like a set. */
+.bl-card-media { aspect-ratio: 16 / 10; padding: 14px 14px 0; }
+.bl-card-img { display: block; border-radius: 12px; overflow: hidden; background: rgb(13, 27, 62); }
 .bl-card-img, .bl-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.bl-card-img img, .bl-cover img { filter: saturate(0.92) contrast(1.03); }
 .bl-card:hover .bl-card-img img { transform: scale(1.03); }
 .bl-card-img img { transition: transform .6s cubic-bezier(0.2, 0, 0, 1); }
-.bl-card-fallback {
+.bl-card-img.bl-card-fallback {
   display: flex; align-items: center; justify-content: center;
   background: rgb(13, 27, 62); background-image: radial-gradient(90% 90% at 80% 10%, rgba(63, 92, 170, 0.55), transparent 65%);
 }
@@ -76,7 +80,7 @@
 
 /* featured: image left, words right */
 .bl-card-featured { flex-direction: row; }
-.bl-card-featured .bl-card-media { flex: 1.35; aspect-ratio: auto; min-height: 420px; }
+.bl-card-featured .bl-card-media { flex: 1.35; aspect-ratio: auto; min-height: 420px; padding: 14px 0 14px 14px; }
 .bl-card-featured .bl-card-body { flex: 1; padding: clamp(30px, 4vw, 52px); justify-content: center; }
 .bl-card-featured .bl-card-title { font-size: clamp(30px, 3.2vw, 42px); font-weight: 200; line-height: 1.05; margin-bottom: 18px; }
 .bl-card-featured .bl-card-excerpt { font-size: 18px; -webkit-line-clamp: 5; }
@@ -106,12 +110,12 @@
 
 .bl-article { background: rgb(244, 235, 225); padding: 0 40px clamp(64px, 9vw, 110px); }
 .bl-cover {
-  max-width: 1080px; margin: 0 auto; position: relative; top: 0;
-  border-radius: 20px; overflow: hidden; box-shadow: 0 24px 60px -30px rgba(13, 27, 62, 0.55);
-  transform: translateY(-1px);
+  max-width: 1080px; margin: 0 auto; padding: 14px; background: #fff;
+  border-radius: 24px; box-shadow: 0 24px 60px -30px rgba(13, 27, 62, 0.55);
 }
+.bl-cover picture { display: block; border-radius: 14px; overflow: hidden; }
 .bl-has-cover { background: linear-gradient(to bottom, rgb(8, 15, 30) 0, rgb(8, 15, 30) 140px, rgb(244, 235, 225) 140px); }
-.bl-cover img { width: 100%; height: auto; }
+.bl-cover img { width: 100%; height: auto; display: block; }
 .bl-article:not(.bl-has-cover) { padding-top: clamp(48px, 7vw, 80px); }
 
 .bl-prose {
@@ -155,7 +159,7 @@
 @media (max-width: 1079px) {
   .bl-grid { grid-template-columns: 1fr 1fr; }
   .bl-card-featured { flex-direction: column; }
-  .bl-card-featured .bl-card-media { min-height: 0; aspect-ratio: 16 / 10; flex: none; }
+  .bl-card-featured .bl-card-media { min-height: 0; aspect-ratio: 16 / 10; flex: none; padding: 14px 14px 0; }
 }
 @media (max-width: 700px) {
   .bl-hero { padding: 120px 20px 56px; }
@@ -168,7 +172,10 @@
   .bl-back { margin-bottom: 24px; }
   .bl-article { padding-left: 16px; padding-right: 16px; }
   .bl-has-cover { background: linear-gradient(to bottom, rgb(8, 15, 30) 0, rgb(8, 15, 30) 70px, rgb(244, 235, 225) 70px); }
-  .bl-cover { border-radius: 14px; }
+  .bl-cover { border-radius: 18px; padding: 10px; }
+  .bl-cover picture { border-radius: 10px; }
+  .bl-card-media { padding: 10px 10px 0; }
+  .bl-card-img { border-radius: 10px; }
   .bl-prose { font-size: 18px; }
   .bl-prose blockquote { font-size: 21px; padding-left: 18px; }
 }

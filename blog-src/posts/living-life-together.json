@@ -8,9 +8,9 @@
   "excerpt": "Hear from Lou on why community matters at Hope Church Winchester — and how Community Groups are bringing people together in homes across the city to share life, grow in faith, and build real friendships.",
   "cover": {
     "src": "assets/blog/living-life-together/cover",
-    "w": 1464,
-    "h": 724,
-    "alt": ""
+    "w": 1500,
+    "h": 989,
+    "alt": "A community group sharing a meal around a dining table"
   },
   "body": [
     {
@@ -88,14 +88,6 @@
     {
       "type": "html",
       "html": "<p><span><em>\"I love attending my Community Group because it enables me to meet and connect with people in the Church who I probably wouldn't normally chat with. I love that there is a whole range of people of different ages, family situations, and backgrounds. </em></span></p><p><span><em>Everyone in my group is so lovely and welcoming, it really feels like a family. And it's great to get to open the word of God together! And it's amazing to just know that you've got people who will always be willing to pray for any situation in your life or give you advice when you're struggling.\" </em></span></p>"
-    },
-    {
-      "type": "img",
-      "src": "assets/blog/living-life-together/07",
-      "w": 1600,
-      "h": 1061,
-      "alt": "",
-      "caption": ""
     },
     {
       "type": "html",

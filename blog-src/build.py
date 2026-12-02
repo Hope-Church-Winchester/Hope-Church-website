@@ -73,7 +73,7 @@ def page(head, nav, footer, assets, *, title, description, canonical, image, bod
     seo = f"""<title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 {assets}
-<link rel="stylesheet" href="blog/blog.css?v=1">
+<link rel="stylesheet" href="blog/blog.css?v=2">
 <!-- SEO -->
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="theme-color" content="#0D1B3E">
